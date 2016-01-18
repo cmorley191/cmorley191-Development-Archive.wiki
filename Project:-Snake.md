@@ -1,5 +1,7 @@
 Disclaimer: Some details from one version of the README.md of Project: Snake are included here for ease of viewing (making no statements about the actual state of this project - visit the project's most current README.md for its details, including licensing).
 
+![The red player winning a game of Snake](http://i.imgur.com/t2jIjMU.png)
+
 # Project: Snake
 
 Snake is an exploratory clone of the classic game of the same
