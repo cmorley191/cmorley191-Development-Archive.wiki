@@ -1,5 +1,7 @@
 Disclaimer: Some details from one version of the README.md of Project: RSACryptographer are included here for ease of viewing (making no statements about the actual state of this project - visit the project's most current README.md for its details, including licensing).
 
+![One run of the console demo of RSACryptographer](http://i.imgur.com/C7KVsUR.png)
+
 # Project: RSACryptographer
 
 RSACryptographer is a public-private key cryptography utility.  
