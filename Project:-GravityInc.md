@@ -1,5 +1,7 @@
 Disclaimer: Some details from one version of the README.md of Project: GravityInc are included here for ease of viewing (making no statements about the actual state of this project - visit the project's most current README.md for its details, including licensing).
 
+![Two of the sample universes in the runnable demo of GravityInc](http://i.imgur.com/WX6j02e.png)
+
 # Project: GravityInc
 
 GravityInc is an oribital physics simulator. It uses the 
