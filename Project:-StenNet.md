@@ -1,5 +1,7 @@
 Disclaimer: Some details from one version of the README.md of Project: StenNet are included here for ease of viewing (making no statements about the actual state of this project - visit the project's most current README.md for its details, including licensing).
 
+![StenNet recognizing a blurred T as the previously trained image](http://i.imgur.com/EKKood8.png)
+
 # Project: StenNet
 
 StenNet is an exploratory project into neural networks.  
