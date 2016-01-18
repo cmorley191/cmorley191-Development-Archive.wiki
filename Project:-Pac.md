@@ -1,5 +1,7 @@
 Disclaimer: Some details from one version of the README.md of Project: Pac are included here for ease of viewing (making no statements about the actual state of this project - visit the project's most current README.md for its details, including licensing).
 
+![The character navigating the maze and eating dots in Pac](http://i.imgur.com/2fqY56g.png)
+
 # Project: Pac
 
 Pac is an exploratory clone of the classic game Pac-Man. It
